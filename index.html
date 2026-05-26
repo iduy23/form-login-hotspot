@@ -2,12 +2,18 @@
 <html>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
 <title>Luminor Hotel Bogor WiFi</title>
 
 <style>
-
+html, body{
+    width:100%;
+    overflow-x:hidden;
+    margin:0;
+    padding:0;
+}
+    
 body{
     margin:0;
     padding:0;
@@ -19,13 +25,16 @@ body{
     width:100%;
     max-width:980px;
     margin:0 auto;
-    padding:15px;
+    padding:12px;
+    box-sizing:border-box;
 }
 
 .box{
+    width:100%;
     background:#ffffff;
     border-radius:10px;
     overflow:hidden;
+    box-sizing:border-box;
 }
 
 /* =======================
@@ -155,6 +164,73 @@ body{
     font-size:12px;
 }
 
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+@media only screen and (max-width:768px){
+
+    body{
+        background:#111111;
+    }
+
+    .wrapper{
+        padding:8px;
+    }
+
+    .content{
+        padding:16px;
+    }
+
+    .slider{
+        height:190px;
+    }
+
+    .logo img{
+        max-width:170px;
+    }
+
+    .caption{
+        font-size:12px;
+        padding:8px;
+    }
+
+    .input{
+        font-size:16px;
+    }
+
+    .button{
+        font-size:15px;
+    }
+
+}
+
+@media only screen and (max-width:480px){
+
+    .slider{
+        height:160px;
+    }
+
+    .content{
+        padding:14px;
+    }
+
+    .logo img{
+        max-width:150px;
+    }
+
+    .subtitle{
+        font-size:13px;
+    }
+
+    .caption{
+        font-size:11px;
+    }
+
+}
+    
 @media only screen and (max-width:600px){
 
     .slider{
